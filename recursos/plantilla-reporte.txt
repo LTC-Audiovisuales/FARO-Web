@@ -1,0 +1,48 @@
+FARO DAW Alpha — reporte de errores
+
+Tipo de problema
+[ ] Descarga, instalación o desinstalación
+[ ] Inicio, cierre inesperado o bloqueo
+[ ] Actualización o aviso de versión obligatoria
+[ ] Grabación, reproducción, edición o automatización
+[ ] Audio, interfaz, ruteo o mezclador
+[ ] Plugin VST3
+[ ] Sesión, medios, video, importación o exportación
+[ ] Pantalla, controles, texto o accesibilidad
+[ ] Otro
+
+Versión exacta de FARO y compilación si aparece:
+Versión de Windows y arquitectura:
+Fecha y hora aproximada del fallo:
+Interfaz, driver, frecuencia y búfer si aplica:
+Plugin, versión y formato si aplica:
+Resolución y escala de Windows si aplica:
+
+Pasos para reproducir:
+1.
+2.
+3.
+
+Qué esperabas:
+Qué pasó y qué mensaje apareció:
+Frecuencia:
+¿Se puede reproducir en una sesión de prueba vacía o con medios propios?:
+Si falló una actualización, ¿qué versión tenías y cuál intentaste instalar?:
+
+Archivos opcionales
+- Captura del mensaje o video breve del problema.
+- Si FARO abre, usá Ayuda > Abrir carpeta de FARO Diagnostics. Si no abre,
+  pegá %LOCALAPPDATA%\FARO DAW\Diagnostics en el Explorador de archivos.
+- De la carpeta de la ejecución correspondiente, adjuntá operations.log y,
+  si existe y contiene datos, exceptions.log. Si falló la instalación,
+  adjuntá el registro del instalador si está disponible.
+
+Revisá los archivos antes de compartirlos. Quitá nombres de clientes, rutas
+personales, credenciales y cualquier dato ajeno al problema. No envíes la
+sesión ni sus medios salvo que puedas reproducir el problema con material
+propio y tengas permiso para compartirlo.
+
+Consentimiento para este envío
+[ ] Autorizo a LTC Audiovisuales a usar los datos que elegí incluir en este
+    reporte para investigar y corregir el problema. Enviar un reporte es
+    voluntario. No hace falta para usar FARO.
