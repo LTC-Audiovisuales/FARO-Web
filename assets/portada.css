@@ -113,7 +113,8 @@ body.portada{margin:0;background:#17101f}
 #faro-portada .link{color:var(--faro-enlace)}
 #faro-portada .stage::before{background:radial-gradient(ellipse 52% 56% at 51% 42%,rgba(158,21,56,.42),rgba(112,66,89,.17) 58%,transparent 99%)}
 
-#faro-portada .ecosistema-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+#faro-portada .ecosistema-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem}
 #faro-portada .ecosistema-grid article{padding-top:.9rem;border-top:1px solid var(--line)}
 #faro-portada .ecosistema-grid p{margin:.6rem 0 .25rem}
+@media(max-width:950px){#faro-portada .ecosistema-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){#faro-portada .ecosistema-grid{grid-template-columns:1fr;gap:1rem}}
