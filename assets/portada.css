@@ -118,3 +118,8 @@ body.portada{margin:0;background:#17101f}
 #faro-portada .ecosistema-grid p{margin:.6rem 0 .25rem}
 @media(max-width:950px){#faro-portada .ecosistema-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){#faro-portada .ecosistema-grid{grid-template-columns:1fr;gap:1rem}}
+
+@media(min-width:951px){
+  #faro-portada .ecosistema-grid article{display:flex;flex-direction:column;align-items:flex-start}
+  #faro-portada .ecosistema-grid article .link{margin-top:auto}
+}
